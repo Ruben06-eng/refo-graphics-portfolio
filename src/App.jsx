@@ -18,7 +18,7 @@ import {
 // 1. STUDIO CONFIGURATION (Update your WhatsApp number here)
 // ============================================================================
 const STUDIO_NAME = 'REFO GRAPHICS';
-const WHATSAPP_NUMBER = '255700000000'; // Replace with your number e.g. 255712345678 (no +)
+const WHATSAPP_NUMBER = '255766364383'; // Replace with your number e.g. 255712345678 (no +)
 
 // ============================================================================
 // 2. PERMANENT ARTWORKS LIST
