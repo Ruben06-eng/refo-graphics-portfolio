@@ -2,9 +2,29 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/png" href="/images/logo.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Refo Graphics Design</title>
+    <meta
+      name="description"
+      content="REFO GRAPHICS — Brand Identity Design, Commercial Printing, and Direct WhatsApp Ordering."
+    />
+    <link rel="icon" type="image/png" href="./images/logo.png" />
+    <title>REFO GRAPHICS — Creat &amp; Precision</title>
+    <script>
+      (function () {
+        try {
+          var savedTheme = localStorage.getItem('refo_theme');
+          var theme = savedTheme === 'dark' || savedTheme === 'light' ? savedTheme : 'light';
+          document.documentElement.setAttribute('data-theme', theme);
+
+          var savedLang = localStorage.getItem('refo_lang');
+          var lang = savedLang === 'sw' || savedLang === 'en' ? savedLang : 'en';
+          document.documentElement.setAttribute('lang', lang);
+        } catch (e) {
+          document.documentElement.setAttribute('data-theme', 'light');
+          document.documentElement.setAttribute('lang', 'en');
+        }
+      })();
+    </script>
   </head>
   <body>
     <div id="root"></div>
