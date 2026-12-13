@@ -19,7 +19,7 @@ import {
 import { supabase, uploadToCloudinary } from './lib/clients';
 
 const STUDIO_NAME = 'REFO GRAPHICS';
-const WHATSAPP_NUMBER = '255700000000';
+const WHATSAPP_NUMBER = '255766364383';
 
 const STORAGE_KEYS = {
   lang: 'refo_lang',
